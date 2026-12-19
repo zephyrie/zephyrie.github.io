@@ -1,232 +1,176 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>MZ // RECORD</title>
-<meta name="description" content="Michael Zephyr, Technical Marketing Engineer Manager at NVIDIA Healthcare. Leads developer engagement and technical strategy across Holoscan, Isaac for Healthcare, MONAI, and the broader medical-AI portfolio." />
-<meta property="og:title" content="MZ // RECORD" />
-<meta property="og:description" content="Michael Zephyr, Technical Marketing Engineer Manager, NVIDIA Healthcare." />
-<meta property="og:type" content="profile" />
-<meta property="og:url" content="https://zephyrie.com/" />
-<meta name="twitter:card" content="summary" />
-<link rel="icon" type="image/x-icon" href="./favicon.ico" />
-<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
-<link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
-<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
-<link rel="manifest" href="./site.webmanifest" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Michael Zephyr · Medical AI, imaging and robotics</title>
+  <meta name="description" content="Michael Zephyr, Senior Manager at NVIDIA Healthcare. I lead a team that builds tools for MedTech developers working on medical imaging, robotics and agentic workflows.">
+  <link rel="canonical" href="https://zephyrie.com/">
+  <meta property="og:title" content="Michael Zephyr · Medical AI, imaging and robotics">
+  <meta property="og:description" content="I lead a team at NVIDIA Healthcare that builds tools for MedTech developers working on medical imaging, robotics and agentic workflows.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://zephyrie.com/">
+  <meta property="og:image" content="https://zephyrie.com/assets/images/profile.jpg">
+  <meta property="og:image:alt" content="Michael Zephyr">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fonts/antonio.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="assets/theme.js"></script>
+  <script defer src="assets/cortex.js"></script>
 </head>
-<body>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
 
-<a class="skip" href="#about">SKIP TO CONTENT</a>
-
-<div class="frame">
-
-  <header class="bar">
-    <div>MZ.SYSTEM</div>
-    <div>STATUS / ACTIVE</div>
-    <div>UPDATED 2026.06.08</div>
+  <header class="wrap mast">
+    <a href="#top" aria-label="Michael Zephyr">
+      <svg width="65" height="32" viewBox="0 0 65 32" aria-hidden="true">
+        <path fill="currentColor" d="M0 31V1h7l8.5 14L24 1h7v30h-7V13l-8.5 14L7 13v18zm35-30h26v6L44 25h17v6H34v-6L51 7H35z"/>
+      </svg>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#monai">Open Source</a>
+      <a href="#experience">Experience</a>
+      <a class="out linkedin" target="_blank" rel="noopener" href="https://linkedin.com/in/michaelzephyr" aria-label="LinkedIn">
+        <span>LinkedIn</span>
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M2 0h16q2 0 2 2v16q0 2-2 2H2q-2 0-2-2V2Q0 0 2 0ZM3 8v9h3V8H3Zm1.5-5a1.65 1.65 0 1 0 0 3.3 1.65 1.65 0 0 0 0-3.3ZM8 8v9h3v-5c0-2.1 3-2.5 3 0v5h3v-5.6c0-4-4.2-4.7-6-2.3V8Z"/>
+        </svg>
+      </a>
+      <button class="theme-toggle" type="button" hidden aria-label="Switch to dark mode">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path class="moon" d="M21 14A9.25 9.25 0 0 1 10 3a9.25 9.25 0 1 0 11 11Z"/>
+          <g class="sun">
+            <circle cx="12" cy="12" r="4.5"/>
+            <path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8m0-14.8-1.8 1.8M6.4 17.6l-1.8 1.8"/>
+          </g>
+        </svg>
+      </button>
+    </nav>
   </header>
 
-  <section class="hero">
-    <div class="hero-name">
-      <h1><span>MICHAEL</span> <span>ZEPHYR</span></h1>
-      <p class="role">TECHNICAL MARKETING ENGINEER MANAGER</p>
-      <p class="role">NVIDIA HEALTHCARE</p>
-    </div>
-    <div class="hero-meta">
-      <img src="./assets/images/profile.jpg" alt="Portrait of Michael Zephyr" width="270" height="270" fetchpriority="high" decoding="async" />
-      <ul>
-        <li><span>TEAM</span><b>MedTech MARKETING ENG</b></li>
-        <li><span>STACK</span><b>HOLOSCAN / ISAAC / MONAI</b></li>
-        <li><span>FOCUS</span><b>OPEN MODELS / PHYSICAL AI / AGENTS</b></li>
-        <li><span>SINCE</span><b>2020-09</b></li>
-      </ul>
-    </div>
-  </section>
+  <main id="main" class="wrap">
+    <section class="cover">
+      <div class="intro-label"><p class="kicker">MedTech developer experience</p></div>
+      <h1><span>Michael</span> <span>Zephyr</span></h1>
+      <p class="intro">I lead a team at NVIDIA Healthcare that builds tools for MedTech developers. We help engineers run open models for medical imaging and robotics, with a focus on agentic workflows.</p>
+      <div class="actions">
+        <a class="cta down" href="#work">Explore my work</a>
+        <a class="out" target="_blank" rel="noopener" href="https://github.com/zephyrie">GitHub</a>
+      </div>
 
-  <main>
+      <figure>
+        <div class="plate">
+          <picture class="fallback">
+            <source media="(prefers-color-scheme: dark)" srcset="assets/images/cortex-dark.webp">
+            <img src="assets/images/cortex-light.webp" width="760" height="760" alt="A three-dimensional rendering of the cerebral cortex">
+          </picture>
+          <canvas width="1200" height="1200" hidden tabindex="0" role="img" aria-label="Interactive 3D cerebral cortex. Drag or use arrow keys to rotate. Press Home to reset."></canvas>
+        </div>
+        <figcaption>
+          <button type="button" hidden aria-label="Reset orientation" title="Reset orientation">
+            Drag to rotate
+            <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true">
+              <path d="M3 10a9 9 0 1 1 1 7M3 3v7h7"/>
+            </svg>
+          </button>
+        </figcaption>
+      </figure>
+    </section>
 
-  <section class="block" id="about" aria-labelledby="about-label">
-    <div class="block-num" aria-hidden="true">01</div>
-    <h2 class="block-label" id="about-label">// ABOUT</h2>
-    <div class="block-body">
-      <p>
-        Builds the platforms hospitals, research labs, and device makers
-        actually ship medical AI on, and is rebuilding those platforms for
-        the agent era. At NVIDIA Healthcare, leads the team that turns
-        research-grade medical AI into deployable infrastructure across
-        model releases, medical imaging, surgical robotics, and
-        hospital-scale digital twins.
-      </p>
-      <p>
-        Current focus: making the stack legible to the coding agents
-        developers increasingly build through, not just to the humans
-        reading docs.
-      </p>
-    </div>
-  </section>
+    <section class="spread" id="work">
+      <div>
+        <p class="kicker">01 / Work</p>
+        <h2>What I work on</h2>
+        <p class="scope">Open models for physical AI and medical imaging — robot control, surgical simulation, segmentation, reconstruction, generation, and reasoning.</p>
+      </div>
+      <div class="topics">
+        <article>
+          <h3>Medical imaging</h3>
+          <p>We help developers run open models on CT scans, MR images, and X-rays. Our examples cover segmentation, reconstruction, image generation, and visual reasoning.</p>
+          <a class="out" href="https://github.com/NVIDIA-Medtech#medical-imaging" target="_blank" rel="noopener">Medical imaging models on GitHub</a>
+        </article>
+        <article>
+          <h3>Robot control &amp; surgical simulation</h3>
+          <p>We show developers how a control policy uses camera images and the robot’s position to guide a surgical instrument. In simulation, developers can see what the camera would capture as the instrument moves and compare how different policies handle the same task.</p>
+          <a class="out" href="https://github.com/NVIDIA-Medtech#physical-ai" target="_blank" rel="noopener">Physical AI models on GitHub</a>
+        </article>
+        <article>
+          <h3>Open models &amp; agentic workflows</h3>
+          <p>We build skills that let coding agents run open models. A developer describes a task and points the agent to a dataset. The agent can then prepare the inputs, run inference, and verify the output files before using them in the next step.</p>
+          <a class="out" href="https://github.com/NVIDIA-Medtech#agent-skills" target="_blank" rel="noopener">Agent skills on GitHub</a>
+        </article>
+      </div>
+    </section>
 
-  <section class="thesis" aria-labelledby="thesis-label">
-    <div class="thesis-mark" aria-hidden="true">&rarr;</div>
-    <h2 class="block-label" id="thesis-label">// THESIS</h2>
-    <p class="thesis-line">
-      The next generation of medical AI developers will build through agents.
-      The platforms that win will be the ones <strong>agents can actually read</strong>.
-    </p>
-  </section>
+    <section class="spread" id="monai">
+      <div>
+        <p class="kicker">02 / Open-source leadership</p>
+        <h2>Project MONAI</h2>
+        <p class="downloads"><strong>15M</strong> downloads</p>
+        <nav class="resources" aria-label="Project MONAI resources">
+          <a class="out" href="https://github.com/Project-MONAI/MONAI" target="_blank" rel="noopener">MONAI on GitHub</a>
+          <a class="out" href="https://www.youtube.com/c/Project-MONAI" target="_blank" rel="noopener">Event recordings on YouTube</a>
+        </nav>
+      </div>
+      <div class="community">
+        <ul class="leadership" aria-label="Project MONAI roles">
+          <li>
+            <span>2024 – Present</span>
+            <h3>Advisory Board Member</h3>
+          </li>
+          <li>
+            <span>2020 – Present</span>
+            <h3>Outreach Working Group Chair</h3>
+          </li>
+        </ul>
+        <p>I help set priorities for developer education and outreach. I lead <span>MedTech Days</span> and host webinars where researchers and clinicians show how they use MONAI. I work with other contributors to run workshops, bootcamps, and hackathons. We write tutorials, prepare slide decks, update the website and documentation, and curate the Model Zoo.</p>
+      </div>
+    </section>
 
-  <section class="block" id="experience" aria-labelledby="experience-label">
-    <div class="block-num" aria-hidden="true">02</div>
-    <h2 class="block-label" id="experience-label">// EXPERIENCE</h2>
-    <div class="block-body">
-
-      <article class="job">
-        <div class="job-meta">
-          <p class="when">2025 &ndash; PRESENT</p>
-          <p class="where">NVIDIA</p>
-          <p class="sub">HEALTHCARE</p>
-        </div>
-        <div class="job-body">
-          <h3>TECHNICAL MARKETING ENGINEER MANAGER</h3>
-          <p class="scope">MedTech / Physical AI for Healthcare / Medical AI / Medical Imaging</p>
-          <p>Leads NVIDIA Healthcare's developer experience function: the team that owns how developers engage with everything under the MedTech portfolio.</p>
-          <ul>
-            <li>Owns the developer experience across the MedTech portfolio: how developers discover, learn, and build with open models, medical imaging, <b>Holoscan</b>, and <b>Isaac for Healthcare</b>, taking every NVIDIA-wide horizontal and making it demoable at the healthcare vertical.</li>
-            <li>Driving how the stack gets used in the agent era: structured developer surfaces (<b>AGENTS.md</b>, layered <b>SKILL.md</b> hierarchies across <b>MONAI</b>, <b>Holoscan</b>, and <b>Isaac for Healthcare</b>) so coding agents can navigate, compose, and ship against the platform.</li>
-            <li>Showcases the portfolio's open foundation models (<b>reasoning, segmentation, generation, and vision-language</b>) to the global medical research community through the docs, demos, READMEs, Hugging Face Spaces, and talks that put state-of-the-art research in developers' hands.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="job">
-        <div class="job-meta">
-          <p class="when">2023 &ndash; 2024</p>
-          <p class="where">NVIDIA</p>
-          <p class="sub">MONAI</p>
-        </div>
-        <div class="job-body">
-          <h3>TECHNICAL PRODUCT MANAGER</h3>
-          <p>Owned product strategy and microservices architecture for MONAI as it matured into an enterprise-grade medical-imaging AI platform.</p>
-          <ul>
-            <li>Launched the first <b class="metric">2</b> <b>MONAI / Medical AI NVIDIA NIMs</b>, productionizing medical-imaging models as enterprise inference microservices.</li>
-            <li>Set the platform roadmap and led engineering collaboration on enterprise MONAI deployments.</li>
-            <li>Drove microservices architecture decisions for medical-imaging AI workloads in clinical environments.</li>
-            <li>Translated research advances into shippable platform features with the engineering team.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="job">
-        <div class="job-meta">
-          <p class="when">2020.09 &ndash; 2023</p>
-          <p class="where">NVIDIA</p>
-          <p class="sub">MONAI</p>
-        </div>
-        <div class="job-body">
-          <h3>TECHNICAL MARKETING ENGINEER / AI EVANGELIST</h3>
-          <p>Built MONAI's developer community from day one into a global open-source standard for medical-imaging AI.</p>
-          <ul>
-            <li>Grew MONAI to <b class="metric">9,000,000+</b> downloads as the open-source standard for medical-imaging AI.</li>
-            <li>Seeded the ecosystem behind <b class="metric">5,000+</b> published papers citing MONAI in clinical and research work.</li>
-            <li>Trained <b class="metric">10,000+</b> developers through workshops, bootcamps, and partner programs.</li>
-            <li>Built a YouTube presence reaching <b class="metric">250,000</b> views, <b class="metric">20,000</b> watch-hours, and <b class="metric">5,500</b> subscribers.</li>
-            <li>Ran the conference talks and community programs that brought new contributors onto the platform.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="job">
-        <div class="job-meta">
-          <p class="when">2017.09 &ndash; 2020.08</p>
-          <p class="where">INTEL</p>
-          <p class="sub">AI ACADEMY</p>
-        </div>
-        <div class="job-body">
-          <h3>AI DEVELOPER EVANGELIST</h3>
-          <p>Taught AI to developers around the world, rotating each year through Intel's Enterprise, IoT, and Higher Education organizations.</p>
-          <ul>
-            <li>Lead instructor across Intel's developer-facing AI training catalog, reaching engineering teams worldwide.</li>
-            <li>Authored core AI curriculum spanning <b>CNNs</b>, <b>NLP</b>, <b>Reinforcement Learning</b>, <b>XGBoost</b>, and IoT-adjacent inference.</li>
-            <li>Delivered keynotes and technical sessions on emerging AI techniques at conferences, workshops, and partner events worldwide.</li>
-            <li>Built academic AI curricula in partnership with third-party publishers.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="job">
-        <div class="job-meta">
-          <p class="when">2012.10 &ndash; 2017.09</p>
-          <p class="where">INTEL</p>
-          <p class="sub">XDK TEAM</p>
-        </div>
-        <div class="job-body">
-          <h3>SENIOR SOFTWARE ENGINEER</h3>
-          <p>Shipped core platform systems on the <b>Intel XDK</b>, Intel's cross-platform HTML5/JavaScript IDE for hybrid mobile-app development.</p>
-          <ul>
-            <li>Built the <b>App Designer</b>, Intel XDK's visual UI builder for cross-platform mobile apps.</li>
-            <li>Led the project system, notification system, and project-build coordination across both backend and UI.</li>
-            <li>Owned version control and the update-patch system that handled migrations between toolset versions.</li>
-          </ul>
-        </div>
-      </article>
-
-    </div>
-  </section>
-
-  <section class="block" id="leadership" aria-labelledby="service-label">
-    <div class="block-num" aria-hidden="true">03</div>
-    <h2 class="block-label" id="service-label">// SERVICE</h2>
-    <div class="block-body">
-      <article class="job compact">
-        <div class="job-meta">
-          <p class="when">2024 &ndash; PRESENT</p>
-          <p class="where">PROJECT MONAI</p>
-        </div>
-        <div class="job-body">
-          <h3>ADVISORY BOARD MEMBER</h3>
-          <ul>
-            <li>Owns the evangelism roadmap and public-facing strategy for Project MONAI: how new users find, evaluate, and adopt the platform.</li>
-            <li>Maintains the website, blogs, LinkedIn presence (incl. the Project page), and content analytics across the public surface.</li>
-            <li>Curates the <b>Model Zoo</b>, general documentation, and TME assets that frame the developer's first impression.</li>
-            <li>Hosts a deep-dive YouTube series and leads the yearly <b>MONAI Days</b> 2&ndash;3 day developer event.</li>
-          </ul>
-        </div>
-      </article>
-      <article class="job compact">
-        <div class="job-meta">
-          <p class="when">2020 &ndash; PRESENT</p>
-          <p class="where">PROJECT MONAI</p>
-        </div>
-        <div class="job-body">
-          <h3>OUTREACH WORKING GROUP CHAIR</h3>
-          <ul>
-            <li>Chairs the working group; directs the MONAI webinar series, social presence, and developer-facing content.</li>
-            <li>Runs the technical bootcamps, workshops, hackathons, and meetups that onboard new contributors and clinical adopters.</li>
-            <li>Curates success stories, tutorials, and training materials that show MONAI in real clinical and research settings.</li>
-          </ul>
-        </div>
-      </article>
-    </div>
-  </section>
-
+    <section class="spread" id="experience">
+      <div class="career-heading">
+        <p class="kicker">03 / Experience</p>
+        <h2>Career</h2>
+        <img class="portrait" src="assets/images/profile.jpg" loading="lazy" decoding="async" width="156" height="156" alt="Michael Zephyr">
+      </div>
+      <div class="roles">
+        <details open>
+          <summary><span>NVIDIA Healthcare · 2025 – Present</span>Senior Manager, Technical Marketing Engineering</summary>
+          <p>I lead the MedTech developer experience team. We write tutorials, build demos and teach workshops on NVIDIA’s open models, MONAI, Holoscan and Isaac for Healthcare. We also write the instructions coding agents use to run our examples.</p>
+        </details>
+        <details open>
+          <summary><span>NVIDIA · 2023 – 2024</span>Technical Product Manager</summary>
+          <p>I set the MONAI product roadmap and worked with engineers on the first two medical imaging models available through NVIDIA NIM.</p>
+        </details>
+        <details open>
+          <summary><span>NVIDIA · 2020 – 2023</span>Senior Technical Marketing Engineer &amp; AI Evangelist</summary>
+          <p>I taught more than 10,000 developers to use MONAI through workshops, bootcamps and partner programs. Our YouTube tutorials reached 250,000 views.</p>
+        </details>
+        <details open>
+          <summary><span>Intel · 2017 – 2020</span>Senior AI Developer Evangelist</summary>
+          <p>I wrote and taught Intel AI Academy courses on computer vision, natural language processing and reinforcement learning. I also worked with publishers to bring AI courses into universities.</p>
+        </details>
+        <details open>
+          <summary><span>Intel · 2012 – 2017</span>Senior Software Engineer</summary>
+          <p>I built the visual app designer in Intel XDK, a development tool for mobile apps. I also led work on the project system, builds, version control and upgrades.</p>
+        </details>
+      </div>
+    </section>
   </main>
 
-  <footer class="bar foot">
-    <div>EOF</div>
-    <nav aria-label="External profiles">
-      <a href="https://github.com/zephyrie">GITHUB/@ZEPHYRIE</a>
-      <span aria-hidden="true">&nbsp;//&nbsp;</span>
-      <a href="https://linkedin.com/in/michaelzephyr">LINKEDIN/MICHAELZEPHYR</a>
+  <footer class="wrap foot">
+    <nav class="links" aria-label="Profile links">
+      <a class="out" target="_blank" rel="noopener" href="https://github.com/zephyrie">GitHub</a>
+      <a class="out" target="_blank" rel="noopener" href="https://linkedin.com/in/michaelzephyr">LinkedIn</a>
+      <a class="up" href="#top">Top</a>
     </nav>
-    <div>&nbsp;</div>
   </footer>
-
-</div>
-
 </body>
 </html>
