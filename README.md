@@ -28,11 +28,11 @@ npm run favicons
 
 ## Cortex artwork
 
-[cortex.bin](assets/cortex.bin) is a stylized adaptation of the left and right pial surfaces from Susanne Stoll and colleagues’ [OpenNeuro dataset ds006128](https://doi.org/10.18112/openneuro.ds006128.v1.0.11), released under [CC0](https://github.com/OpenNeuroDatasets/ds006128/blob/main/dataset_description.json). The [Brain Explorer provenance record](https://github.com/StarKnightt/brain-explorer/blob/master/public/models/brain-atlas.provenance.json) identified the original surface files. The inputs were [lh.pial.T1](https://s3.amazonaws.com/openneuro.org/ds006128/derivatives/FreeSurfer/sub-01/surf/lh.pial.T1) and [rh.pial.T1](https://s3.amazonaws.com/openneuro.org/ds006128/derivatives/FreeSurfer/sub-01/surf/rh.pial.T1).
+[cortex.bin](assets/cortex.bin) is a stylized adaptation of the left and right pial surfaces from Susanne Stoll and colleagues’ [OpenNeuro dataset ds006128](https://openneuro.org/datasets/ds006128/versions/1.0.11), released under [CC0](https://github.com/OpenNeuroDatasets/ds006128/blob/main/dataset_description.json). The [Brain Explorer provenance record](https://github.com/StarKnightt/brain-explorer/blob/master/public/models/brain-atlas.provenance.json) identified the original surface files. The inputs were [lh.pial.T1](https://s3.amazonaws.com/openneuro.org/ds006128/derivatives/FreeSurfer/sub-01/surf/lh.pial.T1) and [rh.pial.T1](https://s3.amazonaws.com/openneuro.org/ds006128/derivatives/FreeSurfer/sub-01/surf/rh.pial.T1).
 
 The local mesh combines both surfaces into 115,998 triangles. It stores the vertex count, positions, normals, ambient visibility and 16-bit triangle indices. The light and dark stills in [assets/images](assets/images/) were rendered from the same mesh.
 
 ## Contact
 
 - GitHub: [@zephyrie](https://github.com/zephyrie)
-- LinkedIn: [michaelzephyr](https://linkedin.com/in/michaelzephyr)
+- LinkedIn: [michaeljzephyr](https://www.linkedin.com/in/michaeljzephyr/)
